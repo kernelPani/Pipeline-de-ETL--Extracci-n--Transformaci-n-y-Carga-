@@ -1,0 +1,27 @@
+--- STDOUT ---
+=== Pipeline ETL de Ventas Diarias INICIADO ===
+Extracting data from 1 files...
+Detected Multisystem Report Format in Temporal.xlsx
+Header found at row 3 (relative to data)
+Extraction successful. Columns: ['date', 'product_id', 'product_name', 'unit_price', 'quantity', 'total_amount', 'transaction_id']
+Extracted 18141 records total.
+Starting transformation phase...
+Cleaned data: 16988 records remaining (dropped 1153 invalid rows).
+Connecting to database: sales_analytics.db...
+Error loading to SQLite: No module named 'pyarrow'
+Exporting processed data directly to dashboard/public/data/dashboard_data.json...
+Error during direct export: 'ExprDateTimeNameSpace' object has no attribute 'format'
+=== Pipeline ETL de Ventas Diarias FINALIZADO ===
+
+Resumen de KPIs Actualizados (Datos Reales):
+
+--- STDERR ---
+Traceback (most recent call last):
+  File "C:\Users\SISTEMAS\Documents\Antigravity Projects\Pipeline de ETL (Extracci�n, Transformaci�n y Carga)\main.py", line 32, in <module>
+    run_pipeline()
+  File "C:\Users\SISTEMAS\Documents\Antigravity Projects\Pipeline de ETL (Extracci�n, Transformaci�n y Carga)\main.py", line 29, in run_pipeline
+    print(kpis)
+  File "C:\Users\SISTEMAS\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 15-52: character maps to <undefined>

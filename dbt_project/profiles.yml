@@ -1,0 +1,9 @@
+default:
+  outputs:
+    dev:
+      type: sqlite
+      threads: 1
+      database: 'sales_analytics'
+      schema: 'main'
+      path: '../sales_analytics.db'
+  target: dev

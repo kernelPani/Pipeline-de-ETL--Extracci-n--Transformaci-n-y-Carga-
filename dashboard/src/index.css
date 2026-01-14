@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f3f2f1] text-[#252423] font-sans antialiased;
+  }
+}
+
+.pbi-card {
+  @apply bg-white border border-[#e1dfdd] shadow-sm overflow-hidden;
+}
+
+.pbi-card-header {
+  @apply px-4 py-2 border-b border-[#f3f2f1] font-bold text-sm text-[#323130] uppercase tracking-wider;
+}
+
+.pbi-filter-bar {
+  @apply bg-white border-b border-[#edebe9] px-6 py-3 flex items-center gap-4;
+}
+
+.pbi-header {
+  @apply bg-[#000] text-white px-6 py-2 flex items-center justify-between;
+}
+
+.text-pbi-blue {
+  color: #0078d4;
+}
+
+.bg-pbi-blue {
+  background-color: #0078d4;
+}
+
+/* Microsoft Fabric / Power BI inspired colors */
+.recharts-default-tooltip {
+  @apply rounded-none border-[#edebe9] shadow-md !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f2f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c8c6c4;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #adb0b0;
+}
